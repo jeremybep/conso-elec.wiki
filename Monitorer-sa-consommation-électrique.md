@@ -1,5 +1,3 @@
-# Intro
-
 L'on peut monitorer un peu tout avec tout type de matériel / protocoles. La température de votre chauffe-eau, la consommation électrique de votre TV, l'humidité de votre maison, ect...
 Comment fait-on ?
 Grossièrement; il faut un appareil qui va faire la captation, et des outils qui vont réceptionner les données.
