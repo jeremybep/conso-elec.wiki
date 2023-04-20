@@ -8,3 +8,4 @@ vous retrouvez souvent les termes :
 * HA = HomeAssistant
 * HAS = HomeAssistant Supervisor
 * HACS = Home Assistant Community Store
+* Broker = Passerelle ou traducteur de protocole
